@@ -1,0 +1,5 @@
+Model,Accuracy (%),F1 Score,ROC-AUC
+KNN,63.42,0.609,0.681
+Logistic Regression,44.97,0.333,0.479
+Random Forest,65.77,0.638,0.703
+Neighbour Vote,86.58,0.851,0.948
